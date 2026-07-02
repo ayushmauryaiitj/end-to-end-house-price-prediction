@@ -85,10 +85,8 @@ python -m streamlit run app.py
 
 ## 📷 Application Preview
 
-## 📷 Application Preview
-
-(images/app1.png)
-(images/app2.png)
+![App](images/app1.png)
+![App](images/app2.png)
 
 ## 📄 License
 
